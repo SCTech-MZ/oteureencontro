@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-MZ">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Conheça a autora e explore as suas obras digitais.">
+    <meta name="theme-color" content="#f7f4ee">
+    <title>Obras da Autora | Livraria Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+    <header class="header"><a class="brand" href="#inicio"><b>L.</b><span id="brand">Livraria da Autora</span></a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+        <nav id="nav"><a href="#inicio">Início</a><a href="#livros">Livros</a><a href="#autora">A autora</a><a
+                href="#contacto">Contacto</a></nav>
+        <button class="cart-trigger" id="cart-open">Carrinho <i id="cart-count">0</i></button>
+    </header>
+    <main>
+        <section class="hero wrap" id="inicio">
+            <div><label>PALAVRAS QUE FICAM</label>
+                <h1>Histórias, ideias e conhecimento em cada <em>página.</em></h1>
+                <p>Explore as obras de <strong data-author>Nome da Autora</strong> e encontre a próxima leitura para
+                    acompanhar a sua jornada.</p>
+                <a class="btn dark" href="#livros" aria-label="Link de redirecionamento ao catalogo de livros">Explorar os livros </a><a class="under" href="#autora" aria-label="Link de redirecionamento para conhecer a autora">Conhecer a
+                    autora</a><small class="note">— E-books disponíveis em formato digital</small>
+            </div>
+            <div class="hero-art">
+                <div class="orbit"></div>
+                <div class="book"><small>UMA OBRA DE</small><strong id="hero-title">O poder de recomeçar</strong><span data-author>Nome da Autora</span></div>
+                <p>Uma biblioteca. Uma voz. Muitas descobertas.</p>
+            </div>
+        </section>
+        <div class="intro">Uma coleção de obras criadas por <strong data-author>Nome da Autora</strong>, reunidas num só lugar para chegar até si.</div>
+        <section class="wrap books" id="livros">
+            <div class="section-head">
+                <div><label>A COLEÇÃO</label>
+                    <h2>Conheça os livros</h2>
+                </div>
+                <p>Explore as obras, descubra os seus temas e escolha a sua próxima leitura.</p>
+            </div>
+            <div class="tools"><input id="search" type="search" placeholder="Pesquisar por título..."
+                    aria-label="Pesquisar livros"><select id="category">
+                    <option value="all">Todas as obras</option>
+                </select></div>
+            <div class="grid" id="book-grid"></div>
+            <p id="empty" class="empty hidden">Não encontrámos livros com esses critérios.</p>
+        </section>
+        <section class="author" id="autora">
+            <div class="portrait"><img id="author-image" class="hidden" alt="Retrato da autora">
+                <div id="portrait-placeholder"><b>Retrato da autora</b></div><span>A AUTORA</span>
+            </div>
+            <div><label>POR TRÁS DAS OBRAS</label>
+                <h2>Uma voz, muitas histórias para partilhar.</h2>
+                <h3 data-author>Nome da Autora</h3>
+                <p id="author-bio">A escrita é uma forma de partilhar experiências, despertar ideias e criar ligações.
+                    Conheça o percurso e a inspiração por detrás destas obras.</p><a class="under" href="#contacto">Fale
+                    connosco</a>
+            </div>
+        </section>
+        <section class="wrap steps"><label>UMA EXPERIÊNCIA SIMPLES</label>
+            <h2>Da escolha à sua próxima leitura.</h2>
+            <div class="step-grid">
+                <article><i>01</i>
+                    <h3>Escolha a obra</h3>
+                    <p>Explore os livros, leia as descrições e adicione os seus favoritos ao carrinho.</p>
+                </article>
+                <article><i>02</i>
+                    <h3>Encomende pelo WhatsApp</h3>
+                    <p>Envie a sua seleção e receba as instruções de pagamento.</p>
+                </article>
+                <article><i>03</i>
+                    <h3>Receba o seu e-book</h3>
+                    <p>Após a confirmação do pagamento, a obra será enviada em PDF pelo WhatsApp.</p>
+                </article>
+            </div>
+        </section>
+        <section class="contact" id="contacto">
+            <div><label>VAMOS CONVERSAR</label>
+                <h2>Tem alguma dúvida<br>sobre as obras?</h2>
+                <p>Entre em contacto connosco. Teremos todo o gosto em ajudar.</p>
+            </div><a class="btn light" id="contact-link" href="#">Falar pelo WhatsApp</a>
+        </section>
+    </main>
+    <footer>
+        <div class="foot-top"><a class="brand" href="#inicio"><b>L.</b><span id="footer-brand">Livraria da
+                    Autora</span></a><span>As palavras aproximam-nos.</span><a href="#inicio">Voltar ao topo ↑</a></div>
+        <div class="foot-bottom"><span>© <span id="year"></span> <span id="copyright">Livraria da Autora</span>. Todos
+                os direitos reservados.</span><span><a href="privacidade.html">Privacidade</a><a
+                    href="termos.html">Termos</a><a href="https://silviocustodiotech.vercel.app" target="_blank"
+                    rel="noopener">Criado por silviocustodiotech</a></span></div>
+    </footer>
+    <div class="overlay hidden" id="overlay"></div>
+    <aside class="drawer" id="drawer" aria-hidden="true">
+        <div class="drawer-head">
+            <div><label>A SUA SELEÇÃO</label>
+                <h2>O carrinho</h2>
+            </div><button id="cart-close" aria-label="Fechar">×</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="drawer-bottom">
+            <div class="total"><span>Total</span><strong id="cart-total">0 MT</strong></div><button
+                class="btn dark checkout" id="checkout">Encomendar pelo WhatsApp <button><small>O pagamento é
+                confirmado manualmente. O PDF é enviado após a confirmação.</small>
+        </div>
+    </aside>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+
+</html>

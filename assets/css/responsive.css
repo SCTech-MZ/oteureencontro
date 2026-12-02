@@ -1,0 +1,227 @@
+@media(max-width:800px) {
+    .header {
+        padding-inline: 20px;
+        gap: 15px
+    }
+
+    .header nav {
+        gap: 15px
+    }
+
+    .hero {
+        gap: 15px
+    }
+
+    .author {
+        gap: 40px;
+        padding-inline: 35px
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:620px) {
+    .book{
+        max-width: fit-content;
+        padding: 8px 10px;
+        height: 300px;
+    }
+    .header {
+        height: 68px
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        border: 0;
+        background: none;
+        font-size: 20px
+    }
+
+    .header nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: #f7f4ee;
+        padding: 18px 22px;
+        flex-direction: column;
+        border-bottom: 1px solid #e5e1d8
+    }
+
+    .header nav.open {
+        display: flex
+    }
+
+    .cart-trigger {
+        font-size: 10px;
+        padding: 7px
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-block: 55px 35px
+    }
+
+    .hero h1 {
+        font-size: 46px
+    }
+
+    .hero-art {
+        height: 320px
+    }
+    .hero-art p{
+        color: black;
+    }
+
+    .orbit {
+        width: 275px;
+        height: 275px
+    }
+
+    .book {
+        width: 185px;
+        height: 225px
+    }
+
+    .book strong {
+        font-size: clamp(18px, 4vw, 24px);
+    }
+
+    .intro {
+        font-size: 14px
+    }
+
+    .books {
+        padding-block: 65px
+    }
+
+    .section-head {
+        display: block
+    }
+
+    .section-head p {
+        margin-top: 12px
+    }
+
+    .tools {
+        flex-direction: column
+    }
+
+    .tools input {
+        width: 100%
+    }
+
+    .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 13px
+    }
+
+    .card .cover {
+        height: 205px
+    }
+
+    .fake-cover {
+        width: 115px;
+        height: 165px;
+        padding: 14px
+    }
+
+    .fake-cover strong {
+        font-size: 18px
+    }
+
+    .card h3 {
+        font-size: 17px
+    }
+
+    .card p {
+        font-size: 10px;
+        min-height: 60px
+    }
+
+    .card-bottom {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .add {
+        width: 100%
+    }
+
+    .author {
+        grid-template-columns: 1fr;
+        padding: 60px 22px;
+        gap: 35px
+    }
+
+    .portrait {
+        height: 310px;
+        width: min(100%, 320px);
+        margin: auto
+    }
+
+    .author h2,
+    .steps h2,
+    .contact h2 {
+        font-size: 35px
+    }
+
+    .steps {
+        padding-block: 65px
+    }
+
+    .step-grid {
+        grid-template-columns: 1fr;
+        gap: 18px
+    }
+
+    .contact {
+        padding: 55px 24px;
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .foot-top>span {
+        display: none
+    }
+
+    .foot-bottom {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .foot-bottom>span:last-child {
+        flex-wrap: wrap;
+        gap: 10px 15px
+    }
+
+    .under {
+        margin-left: 12px
+    }
+}
+
+@media(max-width:370px) {
+    .hero{
+        max-width: 100%;
+    }
+    .hero h1{
+        font-size: clamp(18px, 3vw, 32px);
+    }
+    .grid {
+        grid-template-columns: 1fr
+    }
+
+    .card .cover {
+        height: 260px
+    }
+
+    .fake-cover {
+        width: fit-content;
+        height: 210px;
+        padding: 12px 10px;
+    }
+}

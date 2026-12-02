@@ -1,0 +1,25 @@
+
+
+footer {
+    background: #f0ede6;
+    padding: 30px max(24px, calc((100% - 1120px)/2)) 20px
+}
+.foot-top,.foot-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px
+}
+.foot-top {
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e2ded4
+}
+.foot-top>span,.foot-top>a:last-child {
+    font: italic 12px Georgia;
+    color: #77796f
+}
+.foot-bottom {
+    padding-top: 16px;
+    font-size: 9px;
+    color: #77796f
+}
