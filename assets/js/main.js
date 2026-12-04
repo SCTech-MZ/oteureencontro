@@ -20,10 +20,13 @@ if (CONFIG.authorImage) {
 const featured = BOOKS.find(b => b.featured) || BOOKS[0];
  if (featured) $("#hero-title").textContent = featured.title;
 const phone = CONFIG.whatsappNumber.replace(/\D/g, "");
- if (/^258\d{9}$/.test(phone)) $("#contact-link").href = `https://wa.me/${phone}?text=${encodeURIComponent("Olá! Gostaria de obter informações sobre as obras.")}`;
+ if (/^258\d{9}$/.test(phone)){
+     $("#contact-link").href = `https://wa.me/${phone}?text=${encodeURIComponent("Olá! Gostaria de obter informações sobre as obras.")}`;
+    $("#contact-btn").href = `https://wa.me/${phone}?text=${encodeURIComponent("Olá! Gostaria de obter informações sobre as obras.")}`;
+ } 
 else $("#contact-link").addEventListener("click", e => { 
     e.preventDefault();
-    toast("Configure o WhatsApp em assets/js/config.js.")
+    toast("Configure o WhatsApp")
 });
 const categories = [...new Set(BOOKS.filter(b => b.available).map(b => b.category).filter(Boolean))];
  categories.forEach(c => { 
